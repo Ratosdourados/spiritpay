@@ -1,0 +1,14 @@
+FOTOS DO BANNER "PUBLICIDADE CATÓLICA"
+
+Para trocar uma pessoa, salve a foto nova por cima da antiga, com o mesmo nome:
+
+  centro.png    pessoa principal, a maior do banner
+  esquerda.png  arco da esquerda
+  direita.png   arco da direita
+
+Como deve ser a foto:
+  - PNG sem fundo (transparente)
+  - da cintura para cima
+  - cerca de 900 px de altura, sem sobras vazias nas bordas
+
+As três fotos atuais são provisórias (modelos do Pixabay, sem ligação com o SpiritPay).

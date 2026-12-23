@@ -1,0 +1,21 @@
+Fotos do Pixabay (https://pixabay.com/service/license-summary/)
+
+assets/fotos/
+  padre-celular    https://pixabay.com/photos/id-1352800/
+  amigos-celular   https://pixabay.com/photos/id-2557410/
+  dois-padres      https://pixabay.com/photos/id-1352801/
+  mae-filha        https://pixabay.com/photos/id-7426464/
+  terco-madeira    https://pixabay.com/photos/id-665744/
+  camiseta         https://pixabay.com/photos/id-1886013/
+  biblia           https://pixabay.com/photos/id-2775780/
+  nossa-senhora    https://pixabay.com/photos/id-3184248/
+  confissao        https://pixabay.com/photos/id-3297507/
+  evento-show      https://pixabay.com/photos/id-1867754/
+  missa-campal     https://pixabay.com/photos/id-96511/
+  louvor           https://pixabay.com/photos/id-2590551/
+  igreja           https://pixabay.com/photos/id-7744547/
+
+assets/influenciadores/ (provisórias)
+  centro           https://pixabay.com/photos/id-6920625/
+  direita          https://pixabay.com/photos/id-1868750/
+  esquerda         https://pixabay.com/photos/id-4561250/

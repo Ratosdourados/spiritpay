@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpiritPay | O dízimo da sua paróquia, no WhatsApp</title>
-<meta name="description" content="Plataforma para paróquias receberem dízimo e ofertas por Pix e cartão, com lembrete automático no WhatsApp, painel para o padre e a secretaria e relatório do mês pronto.">
-<meta name="theme-color" content="#0030ce">
-<meta property="og:title" content="SpiritPay | O dízimo da sua paróquia, no WhatsApp">
-<meta property="og:description" content="Dízimo e ofertas por Pix e cartão, com lembrete no WhatsApp. A parte da paróquia é separada na hora.">
+<title>SpiritPay | Tecnologia para a sua paróquia chegar mais longe</title>
+<meta name="description" content="Dízimo e ofertas pelo WhatsApp, publicidade católica com influenciadores, venda de produtos, agenda de confissão, festas e eventos num só lugar.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="SpiritPay | Tecnologia para a sua paróquia chegar mais longe">
+<meta property="og:description" content="Dízimo, campanhas, loja, eventos e confissão num só lugar. A parte da paróquia é separada na hora.">
 <meta property="og:image" content="assets/logo-spiritpay-azul.jpg">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -39,6 +39,8 @@
   <symbol id="i-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14h3l3.5-2.5c.8-.6 2-.5 2.6.3l.4.5L10 14h5l4-3c.9-.6 2 .1 1.8 1.1-.1.4-.3.7-.6 1L15 18H3"/><circle cx="15" cy="6" r="2.5"/></g></symbol>
   <symbol id="i-qr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-4M14 18v2" stroke-linecap="round"/></g></symbol>
   <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l9 4.5v-13L7 10z"/><path d="M8 14.5l1.2 5h2.3L10.6 16M19 9.5a3.5 3.5 0 0 1 0 5"/></g></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></g></symbol>
   <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></g></symbol>
 </svg>
 
@@ -49,10 +51,11 @@
       <span class="wm">sp<span class="wm-i">ı<svg class="wm-star" aria-hidden="true"><use href="#star"/></svg></span>rıtpay</span>
     </a>
     <nav class="nav__links" aria-label="Seções">
-      <a href="#como-funciona">Como funciona</a>
-      <a href="#recursos">Recursos</a>
-      <a href="#dinheiro">Split</a>
-      <a href="#taxa">Taxa</a>
+      <a href="#publicidade">Publicidade</a>
+      <a href="#loja">Produtos</a>
+      <a href="#confissao">Confissão</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#como-funciona">Dízimo</a>
       <a href="#duvidas">Dúvidas</a>
     </nav>
     <div class="nav__cta">
@@ -62,11 +65,12 @@
     </div>
   </div>
   <div class="menu" id="menu" hidden>
-    <a href="#como-funciona">Como funciona</a>
-    <a href="#recursos">Recursos para a paróquia</a>
-    <a href="#dinheiro">Dinheiro da paróquia</a>
-    <a href="#taxa">Taxa com teto</a>
-    <a href="#eventos">Eventos e retiros</a>
+    <a href="#publicidade">Publicidade católica</a>
+    <a href="#loja">Venda de produtos</a>
+    <a href="#confissao">Agenda de confissão</a>
+    <a href="#eventos">Festas e eventos</a>
+    <a href="#como-funciona">Dízimo e ofertas</a>
+    <a href="#recursos">Painel da paróquia</a>
     <a href="#duvidas">Dúvidas</a>
     <a class="btn btn--primary" data-wa href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20conhecer%20o%20SpiritPay%20para%20a%20minha%20par%C3%B3quia." target="_blank" rel="noopener">Falar com a gente</a>
   </div>
@@ -74,54 +78,154 @@
 
 <main class="stack">
 
-  <!-- HERO: texto à esquerda, produto num card grande à direita -->
+  <!-- TOPO: limpo, como o neon.com.br: título em três linhas, uma frase de apoio e a foto com selos de vidro -->
+  <!-- Fotos: Pixabay (créditos em assets/fotos/CREDITOS.txt) -->
   <section class="hero" id="topo" data-hero>
     <div class="wrap hero__grid">
       <div class="hero__text">
-        <p class="kicker" data-ent style="--d:.2s">Uma plataforma feita para a Igreja</p>
-        <h1 class="h1" data-ent style="--d:.3s">
-          <span>O dízimo da sua paróquia,</span>
-          <span class="rot" aria-live="polite">
-            <span class="rot__item is-on">no WhatsApp</span>
-            <span class="rot__item">por Pix e cartão</span>
-            <span class="rot__item">com lembrete</span>
-            <span class="rot__item">sem planilha</span>
-          </span>
-        </h1>
-        <!-- CONFIRMAR: cartão e contribuição mensal automática dependem do gateway (Woovi: cartão e Pix Automático) -->
-        <p class="lead" data-ent style="--d:.6s">O fiel contribui pelo WhatsApp, com Pix ou cartão, avulso ou mensal. O padre e a secretaria acompanham tudo num painel simples, com o relatório do mês pronto.</p>
-        <div class="hero__ctas" data-ent style="--d:.7s">
-          <a class="btn btn--primary btn--lg" data-wa href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20conhecer%20o%20SpiritPay%20para%20a%20minha%20par%C3%B3quia." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Falar com a gente</a>
-          <a class="link-arrow" href="#como-funciona">Ver como funciona <svg><use href="#i-arrow"/></svg></a>
+        <h1 class="h1" data-ent style="--d:.15s">Tecnologia para <br>a sua paróquia <br><em>chegar mais longe.</em></h1>
+        <p class="hero__sub" data-ent style="--d:.35s">Dízimo, campanhas, produtos, eventos <br>e confissão num só lugar.</p>
+        <div class="hero__ctas" data-ent style="--d:.5s">
+          <a class="btn btn--primary btn--lg" data-wa href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20conhecer%20o%20SpiritPay%20para%20a%20minha%20par%C3%B3quia." target="_blank" rel="noopener">Falar com a gente</a>
         </div>
-        <p class="note" data-ent style="--d:.8s">Não substitui a coleta nem o Pix da igreja: complementa</p>
       </div>
-
-      <div class="hero__media hero__media--photo" data-ent="rise" style="--d:.45s" aria-roledescription="carrossel" aria-label="Fotos ilustrativas">
-          <figure class="hp is-on" data-i="0">
-            <img src="assets/hero/fiel.webp" alt="Fiel olhando o celular no banco da igreja" width="896" height="1200" fetchpriority="high">
-            <div class="ov nt" style="--od:0s"><span class="nt__ic nt__ic--wa"><svg><use href="#i-wa"/></svg></span><div class="nt__b"><div class="nt__h"><b>Paróquia São José</b><time>agora</time></div><p>Recebemos o seu dízimo de R$ 80,00. Obrigado!</p></div></div><span class="ov nb" style="--od:0.2s"><i><svg><use href="#i-qr"/></svg></i>Pix na hora</span>
-          </figure>
-          <figure class="hp" data-i="1">
-            <img src="assets/hero/casal.webp" alt="Casal descendo a escadaria da igreja depois da missa" width="896" height="1200" loading="lazy">
-            <div class="ov nl" style="--od:0s"><div class="nl__h">Dízimo da família</div><div class="nl__r"><span class="nl__ic"><svg><use href="#i-check"/></svg></span><span>Novembro</span><b>pago</b></div><div class="nl__r"><span class="nl__ic"><svg><use href="#i-bell"/></svg></span><span>Lembrete</span><b>dia 10</b></div><div class="nl__r"><span class="nl__ic"><svg><use href="#i-repeat"/></svg></span><span>Mensal</span><b>ativo</b></div></div>
-          </figure>
-          <figure class="hp" data-i="2">
-            <img src="assets/hero/senhor.webp" alt="Senhor olhando o celular à mesa de casa, à noite" width="896" height="1200" loading="lazy">
-            <div class="ov nt" style="--od:0s"><span class="nt__ic nt__ic--wa"><svg><use href="#i-wa"/></svg></span><div class="nt__b"><div class="nt__h"><b>Paróquia São José</b><time>21:40</time></div><p>Contribuição recebida. O comprovante está aqui.</p></div></div><span class="ov nb" style="--od:0.2s"><i><svg><use href="#i-calendar"/></svg></i>De casa, a qualquer hora</span>
-          </figure>
-          <figure class="hp" data-i="3">
-            <img src="assets/hero/secretaria.webp" alt="Secretaria paroquial olhando o celular perto da estante" width="896" height="1200" loading="lazy">
-            <div class="ov nl" style="--od:0s"><div class="nl__h">Novembro</div><div class="nl__r"><span class="nl__ic"><svg><use href="#i-chart"/></svg></span><span>Dízimo</span><b>R$ 6.120,00</b></div><div class="nl__r"><span class="nl__ic"><svg><use href="#i-hand"/></svg></span><span>Ofertas</span><b>R$ 2.310,00</b></div><div class="nl__t"><span>Total do mês</span><b>R$ 8.430,00</b></div></div><span class="ov nb" style="--od:0.2s"><i><svg><use href="#i-file"/></svg></i>Sem planilha</span>
-          </figure>
-          <div class="hp__nav" data-ent="fade" style="--d:.9s">
-            <button class="hp__btn" data-dir="-1" aria-label="Foto anterior"><svg><use href="#i-arrow"/></svg></button>
-            <button class="hp__btn hp__btn--next" data-dir="1" aria-label="Próxima foto"><svg class="hp__anel" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20.75"/></svg><svg><use href="#i-arrow"/></svg></button>
-          </div>
+      <div class="hero__media hero__media--photo" data-ent="rise" style="--d:.3s" role="group" aria-roledescription="carrossel" aria-label="Fotos ilustrativas">
+        <figure class="hp is-on" data-i="0">
+          <img src="assets/fotos/padre-celular.webp" alt="Padre jovem olhando o celular ao lado de um colega" width="853" height="853" fetchpriority="high">
+          <span class="ov hb hb--a" style="--od:0s"><i><svg><use href="#i-check"/></svg></i>Dízimo recebido</span><span class="ov hb hb--b" style="--od:0.15s"><i><svg><use href="#i-wa"/></svg></i>Pelo WhatsApp</span>
+        </figure>
+        <figure class="hp" data-i="1">
+          <img src="assets/fotos/amigos-celular.webp" alt="Três amigos sorrindo para o celular" width="853" height="853" loading="lazy">
+          <span class="ov hb hb--a" style="--od:0s"><i><svg><use href="#i-mega"/></svg></i>Campanha no ar</span><span class="ov hb hb--b" style="--od:0.15s"><i><svg><use href="#i-link"/></svg></i>Link compartilhado</span>
+        </figure>
+        <figure class="hp" data-i="2">
+          <img src="assets/fotos/dois-padres.webp" alt="Dois padres, um deles sorrindo, numa praça cheia" width="853" height="853" loading="lazy">
+          <span class="ov hb hb--a" style="--od:0s"><i><svg><use href="#i-calendar"/></svg></i>Confissão marcada</span><span class="ov hb hb--b" style="--od:0.15s"><i><svg><use href="#i-check"/></svg></i>Sem fila</span>
+        </figure>
+        <figure class="hp" data-i="3">
+          <img src="assets/fotos/mae-filha.webp" alt="Mãe abraçando a filha, que segura um celular" width="853" height="853" loading="lazy">
+          <span class="ov hb hb--a" style="--od:0s"><i><svg><use href="#i-ticket"/></svg></i>Ingresso confirmado</span><span class="ov hb hb--b" style="--od:0.15s"><i><svg><use href="#i-qr"/></svg></i>Pix na hora</span>
+        </figure>
+        <div class="hp__nav" data-ent="fade" style="--d:.8s">
+          <button class="hp__btn" data-dir="-1" aria-label="Foto anterior"><svg><use href="#i-arrow"/></svg></button>
+          <button class="hp__btn hp__btn--next" data-dir="1" aria-label="Próxima foto"><svg class="hp__anel" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20.75"/></svg><svg><use href="#i-arrow"/></svg></button>
         </div>
+      </div>
     </div>
   </section>
 
+  <!-- PUBLICIDADE CATÓLICA -->
+  <!-- CONFIRMAR: se as campanhas com influenciadores já estão no ar ou se entra o selo "Em breve" -->
+  <section class="pub" id="publicidade" data-tom="escuro">
+    <div class="wrap">
+      <header class="pub__head">
+        <p class="kicker kicker--light rv">Publicidade católica</p>
+        <h2 class="h2 rv">Quem tem voz leva <em>a Igreja mais longe.</em></h2>
+        <p class="lead lead--light rv">O influenciador divulga a campanha da paróquia. Cada um recebe a sua parte.</p>
+      </header>
+
+      <!-- INFLUENCIADORES: para trocar as pessoas, substitua os arquivos em assets/influenciadores/
+           (esquerda.png, centro.png, direita.png), sempre PNG sem fundo e com o mesmo nome. -->
+      <div class="palco rv" data-rv="rise">
+        <svg class="palco__star" aria-hidden="true"><use href="#star"/></svg>
+        <figure class="inf inf--e"><img src="assets/influenciadores/esquerda.png" alt="" loading="lazy"></figure>
+        <figure class="inf inf--c"><img src="assets/influenciadores/centro.png" alt="Mulher sorrindo enquanto grava com o celular" loading="lazy"></figure>
+        <figure class="inf inf--d"><img src="assets/influenciadores/direita.png" alt="" loading="lazy"></figure>
+        <span class="vidro vidro--1"><i><svg><use href="#i-church"/></svg></i><span><b>Parte da igreja</b><small>separada na hora</small></span></span>
+        <span class="vidro vidro--2"><i><svg><use href="#i-mega"/></svg></i><span><b>Parte do influenciador</b><small>separada na hora</small></span></span>
+        <span class="vidro vidro--3"><i><svg><use href="#i-link"/></svg></i><span><b>Link da campanha</b><small>pronto para divulgar</small></span></span>
+      </div>
+
+      <ul class="linhas">
+        <li class="rv"><b>Um link por campanha</b><p>A paróquia cria a campanha, o influenciador divulga o link.</p></li>
+        <li class="rv"><b>Divisão automática</b><p>O split separa a parte de cada um no momento do pagamento.</p></li>
+        <li class="rv"><b>Para vender ou arrecadar</b><p>Produtos, festas, ações solidárias e o que a paróquia precisar.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="resto">
+
+  <!-- VENDA DE PRODUTOS -->
+  <!-- CONFIRMAR: data de lançamento da venda de produtos -->
+  <section class="sec" id="loja">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker rv">Venda de produtos <span class="soon">Em breve</span></p>
+        <h2 class="h2 rv">A lojinha da paróquia <em>agora cabe num link.</em></h2>
+      </header>
+      <div class="row-cards loja" id="pq-cards">
+        <article class="vcard prod rv">
+          <div class="prod__v prod__v--lilas"><img class="terco" src="assets/fotos/terco-madeira.webp" alt="Terço de madeira com crucifixo de metal" loading="lazy"><span class="ov vidro"><i><svg><use href="#i-check"/></svg></i><b>Pix recebido</b></span></div>
+          <h3>Terços e rosários</h3><p>Vendidos pelo link, retirados na paróquia.</p>
+        </article>
+        <article class="vcard prod rv">
+          <div class="prod__v prod__v--quente"><img class="santa" src="assets/fotos/nossa-senhora.webp" alt="Imagem colorida de Nossa Senhora" loading="lazy"><span class="ov vidro"><i><svg><use href="#i-card"/></svg></i><b>Pix ou cartão</b></span></div>
+          <h3>Presentes</h3><p>Imagens de santos, medalhas e lembranças.</p>
+        </article>
+        <article class="vcard prod rv">
+          <div class="prod__v prod__v--claro"><div class="camisa"><img src="assets/fotos/camiseta.webp" alt="Camiseta branca com a estrela do SpiritPay" loading="lazy"><svg aria-hidden="true"><use href="#star"/></svg></div><span class="ov tams" aria-hidden="true"><i>P</i><i class="on">M</i><i>G</i><i>GG</i></span></div>
+          <h3>Camisetas</h3><p>Da pastoral, do retiro ou da festa.</p>
+        </article>
+        <article class="vcard prod rv">
+          <div class="prod__v prod__v--azul"><img class="solta" src="assets/fotos/biblia.webp" alt="Bíblia antiga de capa escura com um terço" loading="lazy"><span class="ov vidro"><i><svg><use href="#i-link"/></svg></i><b>Link da campanha</b></span></div>
+          <h3>Bíblias e livros</h3><p>Formação e oração para levar para casa.</p>
+        </article>
+      </div>
+      <div class="rd-setas" role="group" aria-label="Navegar pelos produtos">
+        <button class="rd-btn" data-rd="-1" aria-label="Produto anterior" aria-controls="pq-cards"><svg><use href="#i-arrow"/></svg></button>
+        <button class="rd-btn rd-btn--next" data-rd="1" aria-label="Próximo produto" aria-controls="pq-cards"><svg class="rd-anel" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15.9" pathLength="100"/></svg><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA DE CONFISSÃO -->
+  <!-- CONFIRMAR: data de lançamento da agenda de confissão -->
+  <section class="sec conf" id="confissao">
+    <div class="wrap conf__grid">
+      <figure class="conf__foto rv" data-rv="scale"><img src="assets/fotos/confissao.webp" alt="Padre de estola roxa ouvindo uma confissão ao ar livre" width="853" height="1280" loading="lazy"></figure>
+      <div class="conf__txt">
+        <p class="kicker rv">Agenda de confissão <span class="soon">Em breve</span></p>
+        <h2 class="h2 rv">Confissão marcada <em>sem passar pela secretaria.</em></h2>
+        <p class="lead rv">O padre abre os horários. O fiel escolhe o dele pelo celular.</p>
+        <div class="agenda rv" id="agenda">
+          <div class="agenda__top"><b>Escolha um horário</b><small>Exemplo ilustrativo</small></div>
+          <div class="agenda__dias" role="group" aria-label="Dia">
+            <button type="button" data-dia="terça" aria-pressed="false">Ter</button><button type="button" data-dia="quinta" aria-pressed="false">Qui</button><button type="button" data-dia="sexta" aria-pressed="false">Sex</button><button type="button" data-dia="sábado" aria-pressed="true">Sáb</button>
+          </div>
+          <div class="agenda__horas" role="group" aria-label="Horário">
+            <button type="button" aria-pressed="false">16:00</button><button type="button" disabled>16:20</button><button type="button" aria-pressed="true">16:40</button><button type="button" aria-pressed="false">17:00</button><button type="button" aria-pressed="false">17:20</button><button type="button" disabled>17:40</button>
+          </div>
+          <p class="agenda__ok" aria-live="polite"><svg aria-hidden="true"><use href="#i-check"/></svg><span>Confissão <i>no</i> <b>sábado</b>, às <b>16:40</b></span></p>
+        </div>
+        <p class="conf__nota rv">A agenda guarda só o horário. O resto fica entre o fiel, o padre e Deus.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FESTAS E EVENTOS -->
+  <!-- CONFIRMAR: data de lançamento de ingressos e inscrições -->
+  <section class="sec" id="eventos">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker rv">Festas e eventos <span class="soon">Em breve</span></p>
+        <h2 class="h2 rv">Da festa da padroeira ao retiro, <em>ingresso no celular.</em></h2>
+      </header>
+      <div class="ev">
+        <article class="ev__g rv" data-rv="scale">
+          <img src="assets/fotos/evento-show.webp" alt="Público de braços erguidos diante de um palco iluminado" loading="lazy">
+          <div class="ticket" aria-hidden="true">
+            <div class="ticket__top"><small>Ingresso</small><b>Noite de Louvor</b><span>Paróquia São José</span></div>
+            <div class="ticket__cut"></div>
+            <div class="ticket__bottom"><div><small>Participante</small><b>Maria Souza</b></div><div class="ticket__qr"><svg><use href="#i-qr"/></svg></div><div><small>Pagamento</small><b class="ok">Confirmado</b></div></div>
+          </div>
+          <div class="ev__t"><h3>Shows e noites de louvor</h3><p>Compra pelo link, entrada com QR Code.</p></div>
+        </article>
+        <article class="ev__p rv"><img src="assets/fotos/missa-campal.webp" alt="Multidão reunida em uma missa campal" loading="lazy"><div class="ev__t"><h3>Festa da padroeira</h3><p>Venda antecipada, sem fila no caixa.</p></div></article>
+        <article class="ev__p rv"><img src="assets/fotos/louvor.webp" alt="Pessoa de mãos erguidas em um momento de louvor" loading="lazy"><div class="ev__t"><h3>Retiros e encontros</h3><p>Inscritos e pagamentos no painel.</p></div></article>
+      </div>
+    </div>
+  </section>
 
   <!-- COMO FUNCIONA: faixa azul, celular à esquerda e passos com divisórias -->
   <section class="sec sec--blue perks" id="como-funciona" data-tom="escuro">
@@ -150,7 +254,7 @@
         </div>
       </div>
       <div class="blue__text">
-        <p class="kicker kicker--light rv">Como funciona</p>
+        <p class="kicker kicker--light rv">Dízimo e ofertas</p>
         <h2 class="h2 rv">Do “oi” ao comprovante, <em>sem sair do WhatsApp</em></h2>
         <p class="lead lead--light rv">Quatro passos para o fiel. Nenhum aplicativo para baixar.</p>
         <ol class="steps" role="tablist" aria-label="Passos do fiel">
@@ -189,60 +293,15 @@
     </div>
   </section>
 
-  <!-- BENEFÍCIOS EM UMA LINHA -->
-  <section class="benefits" aria-label="Resumo">
-    <div class="wrap benefits__grid">
-      <div class="benefit rv"><i><svg><use href="#i-wa"/></svg></i><div><b>WhatsApp oficial</b><span>API da Meta, sem baixar aplicativo</span></div></div>
-      <!-- CONFIRMAR: cartão recorrente e Pix Automático no gateway -->
-      <div class="benefit rv"><i><svg><use href="#i-qr"/></svg></i><div><b>Pix e cartão</b><span>avulso ou mensal</span></div></div>
-      <!-- CONFIRMAR: valor do teto da taxa (proposta: R$ 2,99) -->
-      <div class="benefit rv"><i><svg><use href="#i-hand"/></svg></i><div><b>Taxa com teto</b><span>ninguém paga mais por doar mais</span></div></div>
-      <div class="benefit rv"><i><svg><use href="#i-chart"/></svg></i><div><b>Relatório do mês</b><span>pronto para a prestação de contas</span></div></div>
-    </div>
-  </section>
-
-  <!-- PARA QUEM: fileira de cards com vídeo (vira carrossel no celular) -->
-  <section class="sec" id="para-quem">
-    <div class="wrap">
-      <header class="head">
-        <p class="kicker rv">Para quem</p>
-        <h2 class="h2 rv">Feito para quem <em>cuida da paróquia</em></h2>
-      </header>
-      <div class="row-cards" id="pq-cards">
-        <article class="vcard rv">
-          <div class="vid pic"><img src="assets/cards/padre.webp" alt="Padre na sacristia olhando o celular" width="1200" height="896" loading="lazy"><div class="ov nk" style="--od:0s"><span>Entradas de novembro</span><b>R$ 8.430,00</b><div class="nk__bars"><i style="--h:34%"></i><i style="--h:48%"></i><i style="--h:41%"></i><i style="--h:62%"></i><i style="--h:55%"></i><i style="--h:86%"></i></div></div></div>
-          <p><b>Padre e pároco.</b> Vê quem contribuiu e quanto entrou no mês, sem pedir planilha para ninguém.</p>
-        </article>
-        <article class="vcard rv">
-          <div class="vid pic"><img src="assets/cards/secretaria.webp" alt="Secretaria paroquial com café diante do notebook" width="1200" height="896" loading="lazy"><div class="ov nl" style="--od:0s"><div class="nl__h">Novas contribuições</div><div class="nl__r"><span class="nl__ic">MS</span><span>Maria Souza · Pix</span><b>R$ 50,00</b></div><div class="nl__r"><span class="nl__ic">JA</span><span>José Almeida · Cartão</span><b>R$ 20,00</b></div></div></div>
-          <p><b>Secretaria paroquial.</b> Para de anotar à mão. Cada contribuição entra no painel com nome, valor e data.</p>
-        </article>
-        <article class="vcard rv">
-          <div class="vid pic"><img src="assets/cards/fiel.webp" alt="Fiel sentado na escadaria da igreja olhando o celular" width="1200" height="896" loading="lazy"><div class="ov nt" style="--od:0s"><span class="nt__ic nt__ic--wa"><svg><use href="#i-wa"/></svg></span><div class="nt__b"><div class="nt__h"><b>Paróquia São José</b><time>agora</time></div><p>Comprovante: dízimo recebido. Deus abençoe!</p></div></div></div>
-          <p><b>Fiel.</b> Contribui em segundos pelo WhatsApp, recebe o comprovante na hora e um obrigado da paróquia.</p>
-        </article>
-        <article class="vcard rv">
-          <div class="vid pic"><img src="assets/cards/eventos.webp" alt="Jovens conversando no gramado de um retiro" width="1200" height="896" loading="lazy"><div class="ov nt" style="--od:0s"><span class="nt__ic"><svg><use href="#i-ticket"/></svg></span><div class="nt__b"><div class="nt__h"><b>Retiro de Jovens</b><time>agora</time></div><p>Inscrição confirmada. Pagamento recebido.</p></div></div></div>
-          <p><b>Pastorais e eventos.</b> Inscrições de retiros, encontros e acampamentos com pagamento pelo WhatsApp. <span class="soon">Em breve</span></p>
-        </article>
-      </div>
-      <div class="rd-setas" aria-label="Navegar pelos cards">
-        <button class="rd-btn" data-rd="-1" aria-label="Card anterior" aria-controls="pq-cards"><svg><use href="#i-arrow"/></svg></button>
-        <button class="rd-btn rd-btn--next" data-rd="1" aria-label="Próximo card" aria-controls="pq-cards"><svg class="rd-anel" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15.9" pathLength="100"/></svg><svg><use href="#i-arrow"/></svg></button>
-      </div>
-    </div>
-  </section>
-
-
   <!-- RECURSOS: seletor em pílulas e painel branco -->
   <section class="sec sec--gray" id="recursos">
     <div class="wrap">
       <header class="head head--split">
         <div>
-          <p class="kicker rv">Para a paróquia</p>
+          <p class="kicker rv">Painel da paróquia</p>
           <h2 class="h2 rv">O que a secretaria fazia na mão, <em>pronto</em></h2>
         </div>
-        <p class="lead rv">Painel, lembretes, dízimo mensal e prestação de contas no mesmo lugar</p>
+        <p class="lead rv">O padre vê as finanças, os dizimistas e os agendamentos no mesmo lugar</p>
       </header>
 
       <div class="pills rv" role="tablist" aria-label="Recursos">
@@ -250,6 +309,7 @@
         <button class="pill" role="tab" aria-selected="false" aria-controls="p-lembretes" id="t-lembretes"><svg><use href="#i-bell"/></svg>Lembretes<i class="pill__bar" aria-hidden="true"></i></button>
         <button class="pill" role="tab" aria-selected="false" aria-controls="p-mensal" id="t-mensal"><svg><use href="#i-repeat"/></svg>Dízimo mensal<i class="pill__bar" aria-hidden="true"></i></button>
         <button class="pill" role="tab" aria-selected="false" aria-controls="p-contas" id="t-contas"><svg><use href="#i-chart"/></svg>Prestação de contas<i class="pill__bar" aria-hidden="true"></i></button>
+        <button class="pill" role="tab" aria-selected="false" aria-controls="p-site" id="t-site"><svg><use href="#i-church"/></svg>Site da paróquia<i class="pill__bar" aria-hidden="true"></i></button>
       </div>
 
       <div class="panels">
@@ -345,6 +405,23 @@
             </div>
           </div>
         </div>
+
+        <!-- CONFIRMAR: se o site da paróquia já é oferecido ou se entra o selo "Em breve" -->
+        <div class="panel" role="tabpanel" id="p-site" aria-labelledby="t-site" hidden>
+          <div class="panel__text">
+            <h3 class="h3">Um site próprio para a paróquia</h3>
+            <p>Horários de missa, avisos, eventos e o botão de contribuir na mesma página, com a cara da comunidade.</p>
+            <ul class="checks">
+              <li><svg><use href="#i-check"/></svg>Horários de missa e confissão</li>
+              <li><svg><use href="#i-check"/></svg>Eventos e campanhas</li>
+              <li><svg><use href="#i-check"/></svg>Dízimo e ofertas a um toque</li>
+            </ul>
+          </div>
+          <div class="panel__media">
+            <span class="tag-ilus">Exemplo ilustrativo</span>
+            <div class="siteco" aria-hidden="true"><div class="siteco__b"><i></i><i></i><i></i></div><div class="siteco__f"><img src="assets/fotos/igreja.webp" alt="" loading="lazy"><b>Paróquia São José</b></div><div class="siteco__l"><span>Missas</span><span>Confissão</span><span>Eventos</span><em>Contribuir</em></div></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -386,65 +463,8 @@
     </div>
   </section>
 
-  <!-- EVENTOS: dois cards grandes -->
-  <!-- CONFIRMAR: data de lançamento de ingressos/inscrições, parcelamento e lojinha do evento -->
-  <section class="sec sec--gray" id="eventos">
-    <div class="wrap">
-      <header class="head">
-        <p class="kicker rv">Eventos e retiros <span class="soon">Em breve</span></p>
-        <h2 class="h2 rv">Inscrição de retiro pelo WhatsApp, <em>como o dízimo</em></h2>
-      </header>
-      <div class="duo">
-        <div class="duo__card duo__card--glow duo__card--img rv"><img src="assets/3d/calendario.webp" alt="" width="800" height="800" loading="lazy"></div>
-        <div class="duo__card duo__card--list rv">
-          <ul class="feat">
-            <li><i><svg><use href="#i-wa"/></svg></i><div><b>Inscrição pelo WhatsApp</b><p>O participante se inscreve na conversa, sem cadastro em site de terceiros.</p></div></li>
-            <li><i><svg><use href="#i-hand"/></svg></i><div><b>Pix ou cartão</b><p>Pagamento no mesmo fluxo do dízimo, com a parte da paróquia separada pelo split.</p></div></li>
-            <li><i><svg><use href="#i-user"/></svg></i><div><b>Lista de inscritos no painel</b><p>Quem pagou, quem falta e o total arrecadado com o evento, sem planilha paralela.</p></div></li>
-            <li><i><svg><use href="#i-ticket"/></svg></i><div><b>Lojinha do evento</b><p>Camiseta, kit e outros itens vendidos junto com a inscrição.</p></div></li>
-          </ul>
-          <!-- CONFIRMAR: agenda de confissão e atendimento como produto futuro -->
-          <p class="also"><svg><use href="#i-calendar"/></svg><span><b>Também no caminho:</b> agenda de confissão e atendimento com o padre, pelo WhatsApp.</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- NÃO SUBSTITUI, COMPLEMENTA -->
-  <section class="sec" id="complementa">
-    <div class="wrap">
-      <header class="head head--split">
-        <div>
-          <p class="kicker rv">Coleta e Pix</p>
-          <h2 class="h2 rv">Não substitui a coleta, <em>complementa</em></h2>
-        </div>
-        <p class="lead rv">A coleta na missa e o Pix da paróquia continuam como estão. O SpiritPay soma a eles e alcança quem ficava de fora.</p>
-      </header>
-      <div class="row-cards">
-        <article class="vcard rv">
-          <div class="vid pic"><img src="assets/cards/lembrete.webp" alt="Senhora na cozinha lendo uma notificação no celular" width="1200" height="896" loading="lazy"><div class="ov nt" style="--od:0s"><span class="nt__ic nt__ic--wa"><svg><use href="#i-wa"/></svg></span><div class="nt__b"><div class="nt__h"><b>Paróquia São José</b><time>08:00</time></div><p>Olá, Maria! Seu dízimo de dezembro está disponível. Toque para pagar com Pix.</p></div></div></div>
-          <p><b>Quem esquece.</b> Recebe o lembrete no dia que escolheu.</p>
-        </article>
-        <article class="vcard rv">
-          <div class="vid pic"><img src="assets/cards/pixcartao.webp" alt="Mãos segurando o celular e um cartão azul" width="1200" height="896" loading="lazy"><div class="ncs"><span class="ov nc" style="--od:0.00s"><i><svg><use href="#i-qr"/></svg></i>Pix</span><span class="ov nc" style="--od:0.12s"><i><svg><use href="#i-card"/></svg></i>Cartão de crédito</span><span class="ov nc" style="--od:0.24s"><i><svg><use href="#i-repeat"/></svg></i>Todo mês</span></div></div>
-          <p><b>Quem não anda com dinheiro.</b> Contribui por Pix ou cartão, do celular.</p>
-        </article>
-        <article class="vcard rv">
-          <div class="vid pic"><img src="assets/cards/copiaecola.webp" alt="Mulher no sofá olhando o celular à noite" width="1200" height="896" loading="lazy"><div class="ov nt" style="--od:0s"><span class="nt__ic nt__ic--wa"><svg><use href="#i-wa"/></svg></span><div class="nt__b"><div class="nt__h"><b>Paróquia São José</b><time>agora</time></div><p>Aqui está o seu Pix copia e cola:</p><code>00020126…5204 0000</code></div></div></div>
-          <p><b>Quem não sabe a chave Pix.</b> Recebe o Pix pronto na conversa.</p>
-        </article>
-        <article class="vcard rv">
-          <div class="vid pic"><img src="assets/cards/decasa.webp" alt="Casal no sofá à noite olhando o celular juntos" width="1200" height="896" loading="lazy"><div class="ov nt" style="--od:0s"><span class="nt__ic nt__ic--wa"><svg><use href="#i-wa"/></svg></span><div class="nt__b"><div class="nt__h"><b>Paróquia São José</b><time>21:40</time></div><p>Contribuição recebida. Obrigado pela oferta!</p></div></div></div>
-          <p><b>Quem não estava na missa.</b> Contribui de casa, a qualquer hora.</p>
-        </article>
-      </div>
-      <p class="foot-line rv">E a secretaria para de passar horas anotando quem deu o quê</p>
-    </div>
-  </section>
-
-
   <!-- CHAMADA FINAL -->
-  <section class="sec pronto" id="contato" data-tom="escuro">
+  <section class="sec pronto" id="contato">
     <div class="wrap">
       <svg class="cta__star" aria-hidden="true"><use href="#star"/></svg>
       <div class="cta cta--card rv" data-rv="scale">
@@ -469,6 +489,8 @@
       <div class="faq__list">
         <div class="faq__tools"><button class="abrir-tudo" type="button" aria-pressed="false"><span>Abrir tudo</span><svg aria-hidden="true"><use href="#i-chev"/></svg></button></div>
         <details class="qa"><summary>A paróquia já recebe Pix direto, sem taxa. Por que usar o SpiritPay?<i><svg><use href="#i-chev"/></svg></i></summary><div class="qa__a"><p>Porque o Pix sozinho não lembra ninguém. O SpiritPay manda o lembrete no dia que o fiel escolheu, permite deixar o dízimo mensal, agradece cada contribuição e entrega o painel e o relatório do mês prontos. O Pix da igreja continua funcionando como sempre.</p></div></details>
+        <!-- CONFIRMAR: como a porcentagem de cada campanha é definida -->
+        <details class="qa"><summary>Como funciona a publicidade católica?<i><svg><use href="#i-chev"/></svg></i></summary><div class="qa__a"><p>A paróquia cria uma campanha e o influenciador divulga o link. Quando alguém compra ou contribui, o split separa na hora a parte da igreja e a parte do influenciador.</p></div></details>
         <details class="qa"><summary>O SpiritPay substitui a coleta?<i><svg><use href="#i-chev"/></svg></i></summary><div class="qa__a"><p>Não. A coleta e o Pix da paróquia continuam. O SpiritPay complementa: alcança quem esqueceria, quem não tem dinheiro na mão e quem não estava na missa no dia da coleta.</p></div></details>
         <details class="qa"><summary>O fiel precisa baixar algum aplicativo?<i><svg><use href="#i-chev"/></svg></i></summary><div class="qa__a"><p>Não. Tudo acontece no WhatsApp. O fiel manda um “oi” pelo QR Code do cartaz ou por um link e contribui ali mesmo.</p></div></details>
         <!-- CONFIRMAR: valor do teto da taxa e ausência de mensalidade -->
@@ -487,12 +509,13 @@
       </div>
     </div>
   </section>
+  </div>
 </main>
 
 <!-- Barra fixa de vidro, como a do Neon: frase que gira e botão com anel de luz -->
 <div class="dock" id="dock">
-  <span class="dock__rot" aria-hidden="true"><span>Dízimo pelo WhatsApp</span><span>Pix ou cartão</span><span>Lembrete todo mês</span></span>
-  <span class="sr-only">Dízimo pelo WhatsApp</span>
+  <span class="dock__rot" aria-hidden="true"><span>Tudo num só lugar</span><span>Publicidade católica</span><span>Dízimo pelo WhatsApp</span></span>
+  <span class="sr-only">Tecnologia para a Igreja</span>
   <a class="btn btn--primary btn--sm dock__btn anel-luz" data-wa href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20conhecer%20o%20SpiritPay%20para%20a%20minha%20par%C3%B3quia." target="_blank" rel="noopener">Falar com a gente</a>
 </div>
 
@@ -507,8 +530,8 @@
       <a class="btn btn--white" data-wa href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20conhecer%20o%20SpiritPay%20para%20a%20minha%20par%C3%B3quia." target="_blank" rel="noopener">Falar com a gente</a>
     </div>
     <nav class="ft__nav" aria-label="Rodapé">
-      <div><h4>Produto</h4><a href="#como-funciona">Como funciona</a><a href="#recursos">Recursos</a><a href="#dinheiro">Split de pagamento</a><a href="#taxa">Taxa com teto</a><a href="#eventos">Eventos e retiros</a></div>
-      <div><h4>Paróquia</h4><a data-wa href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20conhecer%20o%20SpiritPay%20para%20a%20minha%20par%C3%B3quia." target="_blank" rel="noopener">Falar com a gente</a><a href="#complementa">Coleta e Pix</a><a href="#duvidas">Dúvidas</a></div>
+      <div><h4>Produto</h4><a href="#publicidade">Publicidade católica</a><a href="#loja">Venda de produtos</a><a href="#confissao">Agenda de confissão</a><a href="#eventos">Festas e eventos</a><a href="#como-funciona">Dízimo e ofertas</a></div>
+      <div><h4>Paróquia</h4><a data-wa href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20conhecer%20o%20SpiritPay%20para%20a%20minha%20par%C3%B3quia." target="_blank" rel="noopener">Falar com a gente</a><a href="#recursos">Painel da paróquia</a><a href="#taxa">Taxa com teto</a><a href="#duvidas">Dúvidas</a></div>
       <!-- CONFIRMAR: páginas de termos de uso e política de privacidade -->
       <div><h4>Legal</h4><a href="#" aria-disabled="true">Termos de uso</a><a href="#" aria-disabled="true">Política de privacidade</a></div>
     </nav>
