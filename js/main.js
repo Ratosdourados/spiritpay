@@ -51,6 +51,10 @@
     var probe = window.innerHeight - 56, dark = false;
     darks.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < probe && r.bottom > probe) dark = true; });
     dock.classList.toggle('is-dark', dark);
+    /* cabeçalho: logo branco sobre fundo azul, azul sobre fundo claro */
+    var topo = false;
+    darks.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < 44 && r.bottom > 44) topo = true; });
+    nav.classList.toggle('is-dark', topo);
   };
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
@@ -280,6 +284,23 @@
       if (lenis) lenis.resize();
     });
   });
+
+  /* Agenda de confissão: exemplo clicável */
+  var ag = document.getElementById('agenda');
+  if (ag) {
+    var agOk = ag.querySelectorAll('.agenda__ok b');
+    var pick = function (box, out, val) {
+      box.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b || b.disabled) return;
+        box.querySelectorAll('button:not([disabled])').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        out.textContent = val(b);
+        if (box.classList.contains('agenda__dias')) ag.querySelector('.agenda__ok i').textContent = b.dataset.dia === 'sábado' ? 'no' : 'na';
+      });
+    };
+    pick(ag.querySelector('.agenda__dias'), agOk[0], function (b) { return b.dataset.dia; });
+    pick(ag.querySelector('.agenda__horas'), agOk[1], function (b) { return b.textContent; });
+  }
 
   var y = document.querySelector('[data-year]');
   if (y) y.textContent = new Date().getFullYear();
